@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="EMSDB@121.124.125.220" group="SMSS" uuid="f229321a-ad45-4613-a8ea-827ce44594c9">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://121.124.125.220:3307/EMSDB</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="Altibase - SMS@121.124.125.227" group="SMSS" uuid="17e4ac50-8f16-4912-a623-75fbd2350117">
+      <driver-ref>java.sql.Driver</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>Altibase.jdbc.driver.AltibaseDriver</jdbc-driver>
+      <jdbc-url>jdbc:Altibase://121.124.125.227:20301/SMS</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="dev-EMS" group="EMS" uuid="e5757703-b5f4-4412-bd5a-92219eb81902">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://121.124.125.219:3307/EMSDB?characterEncoding=UTF-8&amp;serverTimezone=Asia/Seoul</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="test-EMS" group="EMS" uuid="5af73ec9-c36b-4852-9f43-b27301358da7">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://121.124.125.220:3307/EMSDB?characterEncoding=UTF-8&amp;serverTimezone=Asia/Seoul</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="test-EMS" group="EMS" uuid="ed514973-672b-41be-8bc6-44384057a05d">
+      <driver-ref>java.sql.Driver</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>Altibase.jdbc.driver.AltibaseDriver</jdbc-driver>
+      <jdbc-url>jdbc:Altibase://121.124.125.227:20301/sms</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="local-EMS" group="EMS" uuid="b75f68bc-8146-42da-b2ee-397e492582e5">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://127.0.0.1:3307/</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="dev-VVIS" group="VVIS" uuid="843c0967-6cb9-40de-907b-d4ebb267e96c">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://121.124.125.220:3307/?allowMultiQueries=true&amp;characterEncoding=UTF-8&amp;serverTimezone=UTC</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="VVISDB@121.124.125.215" group="VVIS" uuid="3911eb04-2635-4e76-a926-1a4011622ddc">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://121.124.125.215:3307/VVISDB?allowMultiQueries=true&amp;characterEncoding=UTF-8&amp;serverTimezone=UTC</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="local-VVIS" group="VVIS" uuid="74c1b212-0ceb-496d-8ac5-00ab7692f6f6">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://localhost:3307/VVISDB_VM</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="brdev-VVIS" group="VVIS" uuid="8279eacb-cd5d-4e31-88f1-7715d1d62ab5">
+      <driver-ref>mariadb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.mariadb.jdbc.Driver</jdbc-driver>
+      <jdbc-url>jdbc:mariadb://60.30.143.34:3307</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="Altibase - SMS@121.124.125.227 [2]" uuid="640adc34-955a-49d7-8b37-07459b5937d8">
+      <driver-ref>java.sql.Driver</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>Altibase.jdbc.driver.AltibaseDriver</jdbc-driver>
+      <jdbc-url>jdbc:Altibase://121.124.125.227:20301/SMS</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="@kimbaro.iptime.org" uuid="6d60ab29-a7e4-4d00-97dd-ace0abd492e5">
+      <driver-ref>postgresql</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.postgresql.Driver</jdbc-driver>
+      <jdbc-url>jdbc:postgresql://kimbaro.iptime.org:15432/</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="altibase@BRTBP-SMSS-DB01 " group="SMSS" uuid="886cc444-2f56-4341-8eea-220d78c6b18e">
+      <driver-ref>java.sql.Driver</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>Altibase.jdbc.driver.AltibaseDriver</jdbc-driver>
+      <jdbc-url>jdbc:Altibase://121.124.125.227:20301/SMS</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>
